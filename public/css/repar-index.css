@@ -1,0 +1,131 @@
+/* ===============================
+   CONTENEDOR
+================================ */
+.repair-container {
+    padding: 30px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===============================
+   CARD
+================================ */
+.repair-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 20px 45px rgba(0,0,0,.15);
+}
+
+/* ===============================
+   TITULOS
+================================ */
+.title {
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+.subtitle {
+    margin-top: 25px;
+    font-weight: 700;
+}
+
+/* ===============================
+   FORMULARIO
+================================ */
+.repair-form select,
+.repair-form input,
+.repair-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.repair-form textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+/* ===============================
+   BOTONES
+================================ */
+.btn-primary {
+    width: 100%;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    opacity: .9;
+}
+
+/* ===============================
+   TABLA
+================================ */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.repair-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.repair-table thead {
+    background: #111827;
+    color: white;
+}
+
+.repair-table th,
+.repair-table td {
+    padding: 14px;
+    text-align: center;
+}
+
+.repair-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+/* ===============================
+   BADGES
+================================ */
+.badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    color: white;
+}
+
+.badge.reparacion {
+    background: #16a34a;
+}
+
+.badge.revision {
+    background: #f59e0b;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .repair-card {
+        padding: 20px;
+    }
+}

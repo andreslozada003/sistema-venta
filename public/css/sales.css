@@ -1,0 +1,46 @@
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.sale-card {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+
+.sale-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.sale-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 6px;
+}
+
+.gain {
+    color: green;
+    font-weight: bold;
+}
+
+.summary {
+    background: #f4f6f8;
+    padding: 15px;
+    border-radius: 6px;
+}

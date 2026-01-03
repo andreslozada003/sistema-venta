@@ -1,0 +1,19 @@
+.repair-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.repair-form textarea {
+    grid-column: span 2;
+    height: 80px;
+}
+
+.repair-form button {
+    grid-column: span 2;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+}

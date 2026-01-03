@@ -1,0 +1,167 @@
+/* ===============================
+   CONTENEDOR GENERAL
+================================ */
+.movements-container {
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===============================
+   TITULO
+================================ */
+.title {
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #1f2937;
+}
+
+/* ===============================
+   CARDS
+================================ */
+.card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    margin-bottom: 25px;
+}
+
+/* ===============================
+   FORMULARIO
+================================ */
+.movement-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.movement-form select,
+.movement-form input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    font-size: 14px;
+    transition: all .2s ease;
+}
+
+.movement-form select:focus,
+.movement-form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37,99,235,.15);
+}
+
+/* ===============================
+   BOTON
+================================ */
+.btn-primary {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    border: none;
+    color: #fff;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(37,99,235,.35);
+}
+
+/* ===============================
+   FILTRO
+================================ */
+.filter-box {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+
+.filter-box select {
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    background: #f9fafb;
+    cursor: pointer;
+}
+
+/* ===============================
+   TABLA
+================================ */
+.table-card {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    overflow: hidden;
+}
+
+.movements-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.movements-table thead {
+    background: #f3f4f6;
+}
+
+.movements-table th {
+    padding: 14px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #374151;
+}
+
+.movements-table td {
+    padding: 14px;
+    font-size: 14px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.movements-table tr:hover {
+    background: #f9fafb;
+}
+
+/* ===============================
+   SEMAFORIZACION
+================================ */
+.row-entrada {
+    border-left: 6px solid #16a34a;
+}
+
+.row-salida {
+    border-left: 6px solid #dc2626;
+}
+
+.row-garantia {
+    border-left: 6px solid #f59e0b;
+}
+
+.row-reparacion {
+    border-left: 6px solid #2563eb;
+}
+
+/* ===============================
+   ESTADOS
+================================ */
+.text-center {
+    text-align: center;
+    color: #6b7280;
+    padding: 25px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .movement-form {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-box {
+        justify-content: center;
+    }
+}

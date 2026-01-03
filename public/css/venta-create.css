@@ -1,0 +1,159 @@
+/* ===============================
+   CONTENEDOR
+================================ */
+.sale-container {
+    padding: 30px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===============================
+   CARD
+================================ */
+.sale-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 20px 45px rgba(0,0,0,.15);
+}
+
+/* ===============================
+   TITULO
+================================ */
+.title {
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+/* ===============================
+   FORM
+================================ */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+}
+
+/* ===============================
+   TABLE
+================================ */
+.table-wrapper {
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+.sale-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.sale-table thead {
+    background: linear-gradient(135deg, #111827, #1f2937);
+    color: white;
+}
+
+.sale-table th,
+.sale-table td {
+    padding: 14px;
+    text-align: center;
+}
+
+.sale-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.product-select,
+.qty {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+/* ===============================
+   BOTONES
+================================ */
+.btn-remove {
+    background: #ef4444;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-remove:hover {
+    background: #dc2626;
+}
+
+.btn-secondary {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background: #1d4ed8;
+}
+
+.btn-primary {
+    width: 100%;
+    background: #16a34a;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #15803d;
+}
+
+/* ===============================
+   TOTAL
+================================ */
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.total-box {
+    font-size: 20px;
+    font-weight: 800;
+    color: #111827;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .actions {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+
+    .btn-primary {
+        font-size: 15px;
+    }
+}

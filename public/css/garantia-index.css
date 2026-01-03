@@ -1,0 +1,115 @@
+/* ===============================
+   CONTENEDOR GENERAL
+================================ */
+.garantia-container {
+    padding: 30px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===============================
+   CARD PRINCIPAL
+================================ */
+.garantia-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0,0,0,.15);
+}
+
+/* ===============================
+   TITULO
+================================ */
+.title {
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+/* ===============================
+   FILTRO
+================================ */
+.filter-form {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.filter-form input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+}
+
+/* ===============================
+   BOTON
+================================ */
+.btn-primary {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    opacity: .9;
+}
+
+/* ===============================
+   TABLA
+================================ */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.garantia-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.garantia-table thead {
+    background: #111827;
+    color: white;
+}
+
+.garantia-table th,
+.garantia-table td {
+    padding: 14px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.garantia-table tbody tr:hover {
+    background: #f3f4f6;
+}
+
+/* ===============================
+   CANTIDAD
+================================ */
+.cantidad {
+    font-weight: 900;
+    color: #dc2626;
+    font-size: 16px;
+}
+
+/* ===============================
+   ESTADO VACÍO
+================================ */
+.empty {
+    text-align: center;
+    padding: 20px;
+    color: #6b7280;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .filter-form {
+        flex-direction: column;
+    }
+}
